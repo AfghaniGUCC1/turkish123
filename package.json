@@ -15,7 +15,6 @@
     "cheerio": "^1.0.0",
     "cors": "^2.8.5",
     "express": "^4.21.2",
-    "oman_online_stremio_plugin": "file:../oman_online_stremio_plugin",
     "stremio-addon-sdk": "^1.6.10"
   },
   "optionalDependencies": {
